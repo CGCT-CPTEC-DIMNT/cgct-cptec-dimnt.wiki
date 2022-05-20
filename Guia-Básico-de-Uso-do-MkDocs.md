@@ -4,7 +4,7 @@ O `mkdocs` é um programa escrito para a documentação de códigos e projetos. 
 
 ## Instalação
 
-Considerando que a distribuição Anaconda do Python está instalada na máquina, crie um ambiente para uso do `mkdocs` com o comando:
+Considerando que a [distribuição Anaconda do Python](https://www.anaconda.com/) está instalada na máquina, crie um ambiente para uso do `mkdocs` com o comando:
 ```
 conda create -n mkdocs
 ```

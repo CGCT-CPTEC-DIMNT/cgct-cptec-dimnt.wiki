@@ -1,8 +1,16 @@
 # Guia Básico de Uso do Git
 
-Instruções rápidas de utilização do `git` pela linha de comando. Antes de usar, é necessário instalar o [programa de linha de comando do GitHub](https://cli.github.com/) `gh`.
+Instruções rápidas de utilização do `git` pela linha de comando. Antes de usar, é necessário instalar o programa `git` no seu computador (no Ubuntu, faça `sudo apt install git`). Alternativamente, pode-se instalar também o [programa de linha de comando do GitHub](https://cli.github.com/) `gh`.
 
 ## Clonar um repositório
+```
+git clone https://github.com/usuario/nome_do_repositorio.git
+```
+ou
+```
+git clone git@github.com:usuario/nome_do_repositorio.git
+```
+ou
 ```
 gh repo clone usuario/nome_do_repositorio
 ```

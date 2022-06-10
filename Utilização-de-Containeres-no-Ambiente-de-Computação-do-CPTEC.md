@@ -6,7 +6,7 @@ Para utilizar o Singularity em máquina local ou nas máquinas XC50 e Itapemirim
 
 ## Uso em máquina local
 
-Para a utilização do singularity em máquina local, será necessário instalar a aplicação na máquina. A forma mais fácil de se fazer isso, é por meio do Anaconda. Independente do sistema operacional (i.e., Linux, Windows ou Mac OS), instale o Anaconda (uma distribuição do Python focada para o uso científico - veja instruções em https://projetos.cptec.inpe.br/projects/ad/wiki/Guia_de_Desenvolvimento_em_Python). Com o Anaconda instalado na máquina, crie um ambiente separado e instale o pacote do Singularity:
+Para a utilização do singularity em máquina local, será necessário instalar a aplicação na máquina. A forma mais fácil de se fazer isso, é por meio do Anaconda. Independente do sistema operacional (i.e., Linux, Windows ou Mac OS), instale o Anaconda (uma distribuição do Python focada para o uso científico - veja instruções em [Guia de Desenvolvimento em Python](). Com o Anaconda instalado na máquina, crie um ambiente separado e instale o pacote do Singularity:
 
 ```
 conda create -n SINGULARITY

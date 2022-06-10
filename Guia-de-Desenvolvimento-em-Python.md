@@ -158,7 +158,7 @@ Com a instalação de cada pacote, você irá notar que outros pacotes também s
 
 Veja na lista abaixo alguns Jupyter notebooks mostrando como utilizar alguns dos pacotes do Python.
 
-* Xarray: "https://projetos.cptec.inpe.br/attachments/download/5255/tutorial_xarray-05_04_2019.pdf":https://projetos.cptec.inpe.br/attachments/download/5255/tutorial_xarray-05_04_2019.pdf
+* Xarray: [tutorial_xarray-05_04_2019.ipynb](https://github.com/CGCT-CPTEC-DIMNT/cgct-cptec-dimnt/blob/main/notebook/tutorial_xarray-05_04_2019.ipynb)
 
 ## Utilização do Jupyter na máquina Ilopolis
 

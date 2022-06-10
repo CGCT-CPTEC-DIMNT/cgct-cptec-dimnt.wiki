@@ -211,7 +211,7 @@ Figura 5 - Abrindo o kernel DASSCANPLOT para uso no Jupyter.
 
 Dentro de um notebook do Jupyter, independentemente da linguagem e do kernel utilizado, os comandos são inseridos e executados quando o usuário digitar a combinação de teclas `<SHIFT>+<ENTER>` ou por meio do botão `Run` na barra de ferramentas.
 
-![Seção iterativa](https://github.com/CGCT-CPTEC-DIMNT/cgct-cptec-dimnt/raw/main/wiki/img/ScreenShot2020-08-19at%2009.14.55.png)
+![Seção iterativa](https://github.com/CGCT-CPTEC-DIMNT/cgct-cptec-dimnt/raw/main/wiki/img/ScreenShot2020-08-19at09.14.55.png)
 
 Figura 6 - Seção iterativa do Python com o kernel DASSCANPLOT no Jupyter.
 

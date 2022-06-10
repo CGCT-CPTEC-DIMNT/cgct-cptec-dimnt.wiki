@@ -61,7 +61,7 @@ Para desabilitar o ambiente do Anaconda, utilize o comando:
 conda ./deactivate
 ```
 
-Com isso, o singularity já está pronto para uso, bastando ser necessária a obtenção de um container para o seu uso. Veja em [Criação de Containeres do Singularity]() para mais informações sobre a criação de containeres personalizados.
+Com isso, o singularity já está pronto para uso, bastando ser necessária a obtenção de um container para o seu uso. Veja em [Criação de Containeres do Singularity](https://github.com/CGCT-CPTEC-DIMNT/cgct-cptec-dimnt/wiki/Cria%C3%A7%C3%A3o-de-Containeres-do-Singularity) para mais informações sobre a criação de containeres personalizados.
 
 Veja exemplos de uso de um container nas seções a seguir.
 
@@ -171,3 +171,5 @@ qsub -I -q pesq -l walltime=01:00:00 -l nodes=2:ppn=40 -N SINGULARITY -- /lustre
   cd ${tmpdir}
   aprun -n 200 singularity -d exec --bind /lustre_xc50/user:/lustre_xc50/user /lustre_xc50/carlos_bastarz/singularity/ubuntu_remix_latest.sif ${tmpdir}/stats.x < ${tmpdir}/stats.parm > ${tmpdir}/gsistats.out
   ```
+
+Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)

@@ -254,4 +254,8 @@ Para utilizar a imagem SIF do container criado, utilize o comando a seguir:
 singularity shell -e image_file.sif
 ```
 
-Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)
+--- 
+
+**Contribuição:**
+
+* Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)

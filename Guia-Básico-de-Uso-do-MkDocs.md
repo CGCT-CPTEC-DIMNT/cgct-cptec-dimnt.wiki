@@ -41,3 +41,9 @@ mkdocs serve
 E acesse o endereço `http://127.0.0.1:8000/`.
 
 Todas as modificações feitas nos arquivos do template, são automaticamente atualizadas na página. 
+
+--- 
+
+**Contribuição:**
+
+* Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)

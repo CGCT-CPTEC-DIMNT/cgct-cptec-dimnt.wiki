@@ -45,3 +45,8 @@ git checkout nome_do_branch
 ```
 git checkout -b nome_do_novo_branch
 ```
+--- 
+
+**Contribuição:**
+
+* Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)

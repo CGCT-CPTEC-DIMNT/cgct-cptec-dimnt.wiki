@@ -6,7 +6,7 @@ Para utilizar o Singularity em máquina local ou nas máquinas XC50 e Itapemirim
 
 ## Uso em máquina local
 
-Para a utilização do singularity em máquina local, será necessário instalar a aplicação na máquina. A forma mais fácil de se fazer isso, é por meio do Anaconda. Independente do sistema operacional (i.e., Linux, Windows ou Mac OS), instale o Anaconda (uma distribuição do Python focada para o uso científico - veja instruções em [Guia de Desenvolvimento em Python](). Com o Anaconda instalado na máquina, crie um ambiente separado e instale o pacote do Singularity:
+Para a utilização do singularity em máquina local, será necessário instalar a aplicação na máquina. A forma mais fácil de se fazer isso, é por meio do Anaconda. Independente do sistema operacional (i.e., Linux, Windows ou Mac OS), instale o Anaconda (uma distribuição do Python focada para o uso científico - veja instruções em [Guia de Desenvolvimento em Python](https://github.com/CGCT-CPTEC-DIMNT/cgct-cptec-dimnt/wiki/Guia-de-Desenvolvimento-em-Python). Com o Anaconda instalado na máquina, crie um ambiente separado e instale o pacote do Singularity:
 
 ```
 conda create -n SINGULARITY
@@ -171,5 +171,8 @@ qsub -I -q pesq -l walltime=01:00:00 -l nodes=2:ppn=40 -N SINGULARITY -- /lustre
   cd ${tmpdir}
   aprun -n 200 singularity -d exec --bind /lustre_xc50/user:/lustre_xc50/user /lustre_xc50/carlos_bastarz/singularity/ubuntu_remix_latest.sif ${tmpdir}/stats.x < ${tmpdir}/stats.parm > ${tmpdir}/gsistats.out
   ```
+--- 
 
-Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)
+**Contribuição:**
+
+* Carlos Frederico Bastarz [(carlos.bastarz@inpe.br)](mailto:carlos.bastarz@inpe.br)
